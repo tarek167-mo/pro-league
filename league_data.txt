@@ -1,0 +1,1125 @@
+18
+0
+0 0 0
+TEAMS_BEGIN
+0
+Pyramids FC
+PLAYERS_BEGIN
+1
+Ahmed El Shenawy
+14 05 1991
+Egyptian
+GK
+2
+Ahmed Samy
+31 03 1992
+Egyptian
+CB
+3
+Ali Gabr
+10 01 1989
+Egyptian
+CB
+4
+Mohamed Hamdy
+15 03 1995
+Egyptian
+LB
+5
+Tarek Alaa El Gebaly
+05 01 2002
+Egyptian
+RB
+6
+Ibrahim Blati Toure
+04 08 1994
+Burkina Faso
+CDM
+7
+Ahmed Atef El Sayed
+19 12 2002
+Egyptian
+CDM
+8
+Ramadan Sobhi
+23 01 1997
+Egyptian
+CAM
+9
+Mostafa Fathi
+12 05 1994
+Egyptian
+RW
+10
+Sodiq Awujoola
+10 11 2000
+nigeria
+LW
+11
+Fiston Mayele
+24 06 1994
+Congo
+ST
+PLAYERS_END
+0
+Al Ahly FC
+PLAYERS_BEGIN
+1
+Nejc Gradisar
+06 08 2002
+Slovenia
+ST
+2
+Emam Ashour
+20 02 1998
+Egyptian
+CAM
+3
+Taher Mohamed
+07 03 1997
+Egyptian
+CAM
+4
+Mostafa El Aash
+11 10 2000
+Egyptian
+LB
+5
+Marwan Ateya
+12 08 1998
+Egyptian
+CM
+6
+Ahmed Reda
+19 12 2000
+Egyptian
+CDM
+7
+Mohamed Hany
+25 01 1996
+Egyptian
+RB
+8
+Yasser Ibrahim
+10 02 1993
+Egyptian
+CB
+9
+Rami Rabia
+20 05 1993
+Egyptian
+CB
+10
+Ali Maaloul
+01 01 1990
+Tunisia
+LB
+11
+Mohamed El Shenawy
+18 12 1988
+Egyptian
+GK
+PLAYERS_END
+0
+Zamalek SC
+PLAYERS_BEGIN
+1
+Naser Mansy
+16 11 1997
+Egyptian
+ST
+2
+Mohamed Shehata
+01 01 2001
+Egyptian
+ST
+3
+Nasser Maher
+08 02 1997
+Egyptian
+Lw
+4
+Abdullah Said
+13 07 1985
+Egyptian
+CM
+5
+Omar Gaber
+30 01 1992
+Egyptian
+CM
+6
+Nabil Emad
+06 04 1996
+Egyptian
+RW
+7
+Mahmoud Bentayg
+30 10 1999
+Morocco
+LB
+8
+Hossam Abdelmaguid
+30 04 2001
+Egyptian
+CB
+9
+Sallah Moissaddaq
+23 03 1998
+Morocco
+CB
+10
+Mostafa El Zenary
+09 04 1999
+Egyptian
+RB
+11
+Mohamed Awad
+30 09 1991
+Egyptian
+GK
+PLAYERS_END
+0
+Al Masry SC
+PLAYERS_BEGIN
+1
+Mahmoud Gad
+22 05 1997
+Egyptian
+GK
+2
+Karim El Eraki
+09 10 1996
+Egyptian
+RB
+3
+Baher El Mohamady
+11 01 1996
+Egyptian
+CB
+4
+Khaled Sobhy
+01 01 1994
+Egyptian
+CB
+5
+Mohamed Dabash
+25 11 1990
+Egyptian
+LB
+6
+Mostafa Abou El Khier
+01 01 2004
+Egyptian
+CDM
+7
+Ahmed Ali
+01 09 2000
+Egyptian
+CM
+8
+Khaled El Ghandour
+15 05 1991
+Egyptian
+CAM
+9
+John Ebuka Okoye
+12 11 1996
+Nigerian
+RW
+10
+Salah Mohsen
+01 09 1998
+Egyptian
+ST
+11
+Fakhreddine Ben Youssef
+23 06 1991
+Tunisian
+ST
+PLAYERS_END
+0
+National Bank of Egypt SC
+PLAYERS_BEGIN
+1
+Osama Faisal
+01 01 2001
+Egyptian
+ST
+2
+Ahmed Madbouli
+09 05 1995
+Egyptian
+LW
+3
+Mohamed Ibrahim
+30 03 1992
+Egyptian
+CAM
+4
+Yaw Annor
+03 12 1997
+Togo
+RW
+5
+Ahmed Rabie
+15 01 2001
+Egyptian
+CM
+6
+Mohamed Fathi
+19 12 1992
+Egyptian
+CM
+7
+Issahaku Yakubu
+17 06 1994
+Ghana
+LB
+8
+Sadou Sanbore
+31 12 1992
+Burkina Faso
+CB
+9
+Mahmoud El Gazar
+21 05 1998
+Egyptian
+CB
+10
+Khaled Sayed Abdelshafi
+01 01 2001
+Egyptian
+RB
+11
+Abdelaziz El Balouty 
+30 12 1899
+Egyptian
+GK
+PLAYERS_END
+0
+Pharco FC
+PLAYERS_BEGIN
+1
+Fares El Sayed
+15 10 2001
+Egyptian
+GK
+2
+Jefferson Encada
+17 04 1998
+Guinea-Bissauan
+RB
+3
+Yassin Marei
+07 11 2001
+Egyptian
+CB
+4
+Babacar Ndiaye
+25 10 2004
+Senegalese
+CB
+5
+Azmi Ghouma
+27 02 1998
+Tunisian
+LB
+6
+Mahmoud Emad
+01 06 1998
+Egyptian
+CDM
+7
+Mohamed Fakhry
+04 03 1999
+Egyptian
+CM
+8
+Seif El Agouz
+03 11 2001
+Egyptian
+CAM
+9
+Ahmed Sherif
+08 02 2003
+Egyptian
+RW
+10
+Zouheir El Moutaraji
+01 04 1996
+Moroccan
+LW
+11
+Amr Nasser
+08 03 1999
+Egyptian
+ST
+PLAYERS_END
+0
+Ceramica Cleopatra FC
+PLAYERS_BEGIN
+1
+Mohamed Bassam
+17 03 1989
+Egyptian
+GK
+2
+Ahmed Hany
+19 05 1997
+Egyptian
+RB
+3
+Saad Samir
+01 04 1989
+Egyptian
+CB
+4
+Ragab Nabil
+15 12 1996
+Egyptian
+CB
+5
+Hussein Sayed
+18 09 1991
+Egyptian
+LB
+6
+Ahmed Kendouci
+22 06 1999
+Algerian
+CDM
+7
+Mohamed Reda
+10 11 2000
+Egyptian
+CM
+8
+Ahmed Belhadji
+16 11 1997
+Moroccan
+CAM
+9
+Islam Issa
+01 02 1996
+Egyptian
+RW
+10
+zalaka
+12 09 2000
+Egyptian
+LW
+11
+Fagrie Lakay
+31 05 1997
+South African
+ST
+PLAYERS_END
+0
+Petrojet SC
+PLAYERS_BEGIN
+1
+Omar Salah
+10 01 1998
+Egyptian
+GK
+2
+Ahmed Ghoneim
+25 01 1999
+Egyptian
+RB
+3
+Mahmoud Shedid
+01 04 1991
+Egyptian
+CB
+4
+Hady Reyad
+10 06 1998
+Egyptian
+CB
+5
+Abdallah Mahmoud
+25 12 1997
+Egyptian
+CB
+6
+Islam Abdallah
+18 04 2003
+Egyptian
+LB
+7
+Abdelaziz El Sayed
+16 01 1994
+Egyptian
+CM
+8
+Mohamed Ali Okasha
+01 05 1997
+Egyptian
+CDM
+9
+Rashad El Metwaly
+24 01 2001
+Egyptian
+CAM
+10
+Khaled Abo Ziada
+16 01 1994
+Egyptian
+LW
+11
+Islam Hesham
+01 08 1997
+Egyptian
+ST
+PLAYERS_END
+0
+Haras El Hodoud SC
+PLAYERS_BEGIN
+1
+Mahmoud El Zonfoly
+28  04 1992
+Egyptian
+GK
+2
+Mohamed El Deghemy
+11 11 1993
+Egyptian
+RB
+3
+Ibrahim Abdel Hakim
+01 01 2003
+Egyptian
+CB
+4
+karim Yehia
+21 05 1998
+Egyptian
+CB
+5
+Fawzi El Henawy
+29 09 1998
+Egyptian
+LB
+6
+Emeka Christian Eze
+22 12 1992
+Nigerian
+CDM
+7
+Mohamed Magli
+24 06 1996
+Egyptian
+CM
+8
+Mohamed Ashraf Roqa
+10 07 1993
+Egyptian
+CM
+9
+Mofossé Trésor Karidioula
+16 01 1998
+Ivorian
+RW
+10
+Hazem Mohamed
+08 03 2003
+Egyptian
+LW
+11
+Amr Gamal
+01 08 1991
+Egyptian
+ST
+PLAYERS_END
+0
+ZED FC
+PLAYERS_BEGIN
+1
+Mostafa Ziko
+27 04 1997
+Egyptian
+LW
+2
+Shady Hussein
+01 05 1993
+Egytian
+ST
+3
+Mostafa Saad Messi
+22 08 2001
+Egyptian
+RW
+4
+Peter Zilu Mutumosi
+25 05 1998
+DR Congo
+CM
+5
+Ahmed Adel Messi
+25 09 1997
+Egyptian
+CM
+6
+Maata Magassa
+01 01 2004
+Mauritania
+CM
+7
+Ahmed Tarek
+01 01 2000
+Egyptian
+LB
+8
+Mohamed Isamil
+01 08 1999
+Egyptian
+CB
+9
+Ali Gamal
+26 01 1999
+Egyptian
+CB
+10
+Ahmed Sayed
+20 04 2002
+Egyptian
+RB
+11
+Ali Lotfi
+14 10 1989
+Egyptian 
+GK
+PLAYERS_END
+0
+El Gouna FC
+PLAYERS_BEGIN
+1
+Favour Akem
+21 01 2004
+Nigeria
+ST
+2
+Mohamed El Nahas
+21 02 2002
+Egyptian
+ST
+3
+Belal El Sayed
+23 11 2000
+Egyptian
+LW
+4
+Hafiz Ibrahim
+10 05 2002
+Ghana
+CM
+5
+Nour El Sayed
+01 09 1984
+Egyptian
+CM
+6
+Tolulope Samuel Ojo
+01 06 2003
+Nigeria
+RW
+7
+Alieu Jatta 
+18 09 1995
+Gambia
+LB
+8
+Ahmed Hamed Shousha
+21 10 1993
+Egyptian
+CB
+9
+Ahmed El Aash
+01 01 1998
+Egyptian
+CB
+10
+Abdelgawad Taalab
+26 01 2002
+Egyptian
+RB
+11
+Mohamed Alaa
+01 09 1999
+Egyptian 
+GK
+PLAYERS_END
+0
+Al Ittihad Alexandria Club
+PLAYERS_BEGIN
+1
+Fady Farid
+30 12 1899
+Egyptian
+ST
+2
+Amr Gomaa
+10 08 1999
+Egyptian
+LW
+3
+Nasser Nasser
+01 06 1996
+Egyptian 
+CM
+4
+Omar El Wahsh
+04 03 1995
+Egyptian
+CM
+5
+Islam Samir 
+01 01 1999
+Egyptian
+RW
+6
+Karin El Deeb
+25 02 1995
+Egyptian
+LB
+7
+Mohamed El Maghraby
+28 04 2001
+Egyptian
+CB
+8
+Mohamed shabana
+06 04 1995
+Egyptian
+CB
+9
+Mostafa Ibrahim
+20 05 2000
+Egyptian 
+CB
+10
+Ahmed Ayman
+01 07 1994
+Egyptian
+RB
+11
+Mahdi Soliman
+06 08 1987
+Egyptian
+GK
+PLAYERS_END
+0
+Tala'ea El Gaish SC
+PLAYERS_BEGIN
+1
+Ragab Omran 
+09 01 1994
+Egyptian
+ST
+2
+Emad Fathi
+06 01 1993
+Egypt
+LW
+3
+Ahmed Zola
+07 07 1995
+Egyptian
+CM
+4
+Kareem Tarek
+23 01 1992
+Egyptian
+CM
+5
+Youssry Wahid
+28 03 1998
+Egyptian
+RW
+6
+Ali Hamdi
+19 04 1999
+Egyptian
+CDM
+7
+Ahmed Meteb
+01 10 1996
+Egyptian
+LB
+8
+Mohamed Camacho
+15 06 1993
+Egyptian
+CB
+9
+Khaled sobhi
+09 09 1989
+Egyptian
+CB
+10
+Ahmed Alaa
+01 01 1994
+Egyptian
+RB
+11
+Mohamed Shaaban
+01 01 1994
+Egyptian
+GK
+PLAYERS_END
+0
+Smouha SC
+PLAYERS_BEGIN
+1
+El-Hani Soliman
+08 07 1984
+Egyptian
+GK
+2
+Barakat Haggag
+01 10 1997
+Egyptian
+RB
+3
+Mohamed Mostafa Mido
+01 01 1993
+Egyptian
+CB
+4
+Abdallah Bostangy
+04 04 2005
+Egyptian
+CB
+5
+Mahmoud Wahid
+19 06 1994
+Egyptian
+LB
+6
+Dodo Dokou
+04 05 2004
+Beninese
+CDM
+7
+Mahmoud Saber
+30 07 2001
+Egyptian
+CM
+8
+Mohamed Metwaly Canaria
+26 08 1998
+Egyptian
+CAM
+9
+Abubakar Liadi
+01 01 2002
+Nigerian
+RW
+10
+Abdelkabir El Ouadi
+20 02 1993
+Moroccan
+LW
+11
+Mohamed Salem
+01 01 1994
+Egyptian
+ST
+PLAYERS_END
+0
+Ghazl El Mahalla SC
+PLAYERS_BEGIN
+1
+Amer Amer
+02 04 1987
+Egyptian
+GK
+2
+Mohamed Gaber
+05 04 1990
+Egyptian
+RB
+3
+Mohamed Ashraf
+22 05 1998
+Egyptian
+CB
+4
+Amr El Gazar
+20 09 1999
+Egyptian
+CB
+5
+Emad Mayhoub
+01 01 2001
+Egyptian
+LB
+6
+Ashraf Ben Sharqi
+20 12 2000
+Egyptian
+CDM
+7
+Ahmed Castelo
+01 01 1999
+Egypyian
+CDM
+8
+Ahmed Fawzi
+23 05 2002
+Egyptian
+CAM
+9
+Abdo Yehia
+01 01 1999
+Egypytian
+RW
+10
+Mory Toure
+06 01 2003
+Ivory Coast
+LW
+11
+Mohamed Ali Ben Hammouda
+24 07 1998
+Tunisia
+ST
+PLAYERS_END
+0
+Ismaily SC
+PLAYERS_BEGIN
+1
+Ahmed Adel Abdel Moneim
+10 04 1987
+Egyptian
+GK
+2
+Mohamed Nasr
+25 01 2000
+Egyptian
+RB
+3
+Mohamed Ammar
+01 09 1999
+Egyptian
+CB
+4
+Abdallah Hassan
+29 09 2005
+Egyptian
+CB
+5
+Abdallah Mohamed
+01 09 2002
+Egyptian
+LB
+6
+Mohamed Hassan
+03 10 1993
+Egyptian
+CDM
+7
+Emad Hamdi
+14 01 1993
+Egyptian
+CM
+8
+Mohamed Bayoumi
+07 04 2000
+Egyptian
+CM
+9
+Mohamed Abdel Samiae
+10 03 2000
+Egyptian
+RW
+10
+Khaled Al-Nabris
+27 03 2003
+Palestinian
+LW
+11
+Marwan Hamdi
+30 09 2001
+Egyptian
+ST
+PLAYERS_END
+0
+ENPPI SC
+PLAYERS_BEGIN
+1
+Abdel Rahman Samir
+19 05 2000
+Egyptian
+GK
+2
+Mohamed Samir
+01 01 2001
+Egyptian
+CB
+3
+Ahmed Sabeha
+21 08 1999
+Egyptian
+CB
+4
+Hesham Adel
+01 01 1997
+Egyptian
+CB
+5
+Mostafa Dowidar
+07 02 1999
+Egyptian
+LB
+6
+Seif El Deen Essam
+01 01 2004
+Egyptian
+CDM
+7
+Ahmed Sobhi El Agouz
+01 01 1993
+Egyptian
+CM
+8
+Ahmed Nader Hawash
+01 01 2003
+Egyptian
+CM
+9
+Mohamed Sherif
+26 05 1999
+Egyptian
+RW
+10
+Salah Zayed
+07 12 1999
+Egyptian
+LW
+11
+Ahmed Amin Aoufa
+01 01 1996
+Egyptian
+ST
+PLAYERS_END
+0
+Modern Sport FC
+PLAYERS_BEGIN
+1
+Mootez Zaddem 
+05 01 2001
+Tunisia
+LW
+2
+Hossam Hassan
+02 09 1993
+Egyptian
+ST
+3
+Mohamed Mossad
+14 09 2001
+Egyptian
+RW
+4
+Mohamed Helal
+08 10 1995
+Egyptian
+CM
+5
+Ahmed Youssef
+02 05 1999
+Egyptian
+CM
+6
+Mohamed Sabry 
+19 12 2000
+Egyptian
+CM
+7
+Mohamed Desouki
+18 12 1997
+Egyptian
+LB
+8
+Ali Elfil
+13 12 1992
+Egyptian
+CB
+9
+Mohamoud Rizk
+01 11 1993
+Egyptian
+CB
+10
+Ali Fawzi
+17 05 1992
+Egyptian
+RB
+11
+Karim Emad
+26 04 1997
+Egyptian
+GK
+PLAYERS_END
+TEAMS_END
+MATCHES_BEGIN
+MATCHES_END
+TABLE_BEGIN
+0
+Pyramids FC
+0 0 0 0
+1
+Al Ahly FC
+0 0 0 0
+2
+Zamalek SC
+0 0 0 0
+3
+Al Masry SC
+0 0 0 0
+4
+National Bank of Egypt SC
+0 0 0 0
+5
+Pharco FC
+0 0 0 0
+6
+Ceramica Cleopatra FC
+0 0 0 0
+7
+Petrojet SC
+0 0 0 0
+8
+Haras El Hodoud SC
+0 0 0 0
+9
+ZED FC
+0 0 0 0
+10
+El Gouna FC
+0 0 0 0
+11
+Al Ittihad Alexandria Club
+0 0 0 0
+12
+Tala'ea El Gaish SC
+0 0 0 0
+13
+Smouha SC
+0 0 0 0
+14
+Ghazl El Mahalla SC
+0 0 0 0
+15
+Ismaily SC
+0 0 0 0
+16
+ENPPI SC
+0 0 0 0
+17
+Modern Sport FC
+0 0 0 0
+TABLE_END
